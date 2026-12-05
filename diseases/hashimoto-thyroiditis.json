@@ -345,6 +345,229 @@
         "D04",
         "D05"
       ]
+    },
+    {
+      "id": "DME-PITUITARY",
+      "entity_type": "organ",
+      "name": "Pituitary gland",
+      "description": "Endocrine organ that secretes thyroid-stimulating hormone as part of the hypothalamic-pituitary-thyroid axis.",
+      "synonyms": [
+        "Hypophysis"
+      ],
+      "identifiers": [],
+      "attributes": {},
+      "status": "draft",
+      "domains": [
+        "D07"
+      ]
+    },
+    {
+      "id": "DME-TSH",
+      "entity_type": "protein",
+      "name": "Thyroid-stimulating hormone",
+      "description": "Pituitary glycoprotein hormone that stimulates thyroid follicular cells and regulates thyroid hormone synthesis and secretion.",
+      "synonyms": [
+        "TSH",
+        "Thyrotropin"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "molecule_type": "glycoprotein hormone"
+      },
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D07",
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-T4",
+      "entity_type": "chemical",
+      "name": "Thyroxine",
+      "description": "The principal hormone secreted by the thyroid gland; also known as tetraiodothyronine.",
+      "synonyms": [
+        "T4",
+        "Thyroxine"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "abbreviation": "T4"
+      },
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D07",
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-T3",
+      "entity_type": "chemical",
+      "name": "Triiodothyronine",
+      "description": "Biologically active thyroid hormone produced by the thyroid gland and by peripheral conversion of T4.",
+      "synonyms": [
+        "T3",
+        "Triiodothyronine"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "abbreviation": "T3"
+      },
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DME-THYROID-HORMONE-SYNTHESIS",
+      "entity_type": "biological_process",
+      "name": "Thyroid hormone synthesis and secretion",
+      "description": "Thyroid follicular cell processes that synthesize and release thyroid hormones, principally T4 and smaller amounts of T3.",
+      "synonyms": [],
+      "identifiers": [],
+      "attributes": {},
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DME-PERIPHERAL-T4-T3-CONVERSION",
+      "entity_type": "biological_process",
+      "name": "Peripheral T4-to-T3 conversion",
+      "description": "Enzymatic conversion of thyroxine to triiodothyronine in peripheral tissues.",
+      "synonyms": [
+        "Peripheral deiodination"
+      ],
+      "identifiers": [],
+      "attributes": {},
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DME-EUTHYROID-STATE",
+      "entity_type": "physiological_function",
+      "name": "Euthyroid state",
+      "description": "State in which circulating thyroid hormone levels and thyroid regulatory function remain within appropriate reference ranges.",
+      "synonyms": [
+        "Euthyroidism"
+      ],
+      "identifiers": [],
+      "attributes": {},
+      "status": "draft",
+      "domains": [
+        "D07",
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-SUBCLINICAL-HYPOTHYROIDISM",
+      "entity_type": "physiological_dysfunction",
+      "name": "Subclinical hypothyroidism",
+      "description": "Biochemical pattern of elevated TSH with free T4 remaining within the reference interval in primary thyroid dysfunction.",
+      "synonyms": [],
+      "identifiers": [],
+      "attributes": {
+        "typical_laboratory_pattern": "Elevated TSH with normal free T4"
+      },
+      "status": "draft",
+      "domains": [
+        "D07",
+        "D09",
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-OVERT-HYPOTHYROIDISM",
+      "entity_type": "physiological_dysfunction",
+      "name": "Overt primary hypothyroidism",
+      "description": "Primary thyroid dysfunction characterized by elevated TSH and low circulating free T4.",
+      "synonyms": [
+        "Clinical primary hypothyroidism"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "typical_laboratory_pattern": "Elevated TSH with low free T4"
+      },
+      "status": "draft",
+      "domains": [
+        "D07",
+        "D09",
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-TRANSIENT-THYROTOXICOSIS",
+      "entity_type": "physiological_dysfunction",
+      "name": "Transient thyrotoxicosis associated with thyroiditis",
+      "description": "Temporary excess of circulating thyroid hormones that can occur when damaged thyroid follicles release stored hormone.",
+      "synonyms": [
+        "Hashitoxicosis"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "mechanism": "Release of stored thyroid hormones from damaged follicles"
+      },
+      "status": "draft",
+      "domains": [
+        "D07",
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-ELEVATED-TSH",
+      "entity_type": "clinical_finding",
+      "name": "Elevated serum TSH",
+      "description": "Serum thyroid-stimulating hormone concentration above the applicable laboratory reference interval.",
+      "synonyms": [],
+      "identifiers": [],
+      "attributes": {
+        "measurement": "Serum TSH"
+      },
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-LOW-FT4",
+      "entity_type": "clinical_finding",
+      "name": "Low serum free T4",
+      "description": "Free thyroxine concentration below the applicable laboratory reference interval.",
+      "synonyms": [
+        "Low FT4"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "measurement": "Serum free T4"
+      },
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-NORMAL-FT4",
+      "entity_type": "clinical_finding",
+      "name": "Normal serum free T4",
+      "description": "Free thyroxine concentration within the applicable laboratory reference interval.",
+      "synonyms": [
+        "Normal FT4"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "measurement": "Serum free T4"
+      },
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
     }
   ],
   "relationships": [
@@ -793,6 +1016,333 @@
         "D04",
         "D05"
       ]
+    },
+    {
+      "id": "DMR-HT-020",
+      "source_id": "DME-PITUITARY",
+      "target_id": "DME-TSH",
+      "relationship_type": "produces",
+      "description": "The anterior pituitary produces and secretes thyroid-stimulating hormone.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07"
+      ]
+    },
+    {
+      "id": "DMR-HT-021",
+      "source_id": "DME-TSH",
+      "target_id": "DME-THYROID-HORMONE-SYNTHESIS",
+      "relationship_type": "activates",
+      "description": "TSH stimulates thyroid follicular cell activity, including thyroid hormone synthesis and secretion.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DMR-HT-022",
+      "source_id": "DME-THYROCYTE-INJURY",
+      "target_id": "DME-THYROID-HORMONE-SYNTHESIS",
+      "relationship_type": "decreases_activity",
+      "description": "Extensive thyroid follicular cell injury can impair the gland's capacity to synthesize and secrete thyroid hormones.",
+      "qualifiers": {
+        "polarity": "negative",
+        "directionality": "directed",
+        "directness": "indirect"
+      },
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-009"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D06",
+        "D07",
+        "D08"
+      ]
+    },
+    {
+      "id": "DMR-HT-023",
+      "source_id": "DME-THYROID-HORMONE-SYNTHESIS",
+      "target_id": "DME-T4",
+      "relationship_type": "produces",
+      "description": "Thyroid follicular cells synthesize and secrete thyroxine.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DMR-HT-024",
+      "source_id": "DME-T4",
+      "target_id": "DME-PERIPHERAL-T4-T3-CONVERSION",
+      "relationship_type": "participates_in",
+      "description": "T4 serves as the substrate for peripheral enzymatic conversion to T3.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DMR-HT-025",
+      "source_id": "DME-PERIPHERAL-T4-T3-CONVERSION",
+      "target_id": "DME-T3",
+      "relationship_type": "produces",
+      "description": "Peripheral deiodination of T4 produces biologically active T3.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D07"
+      ]
+    },
+    {
+      "id": "DMR-HT-026",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-EUTHYROID-STATE",
+      "relationship_type": "associated_with",
+      "description": "Hashimoto thyroiditis can be present while thyroid hormone levels and thyroid function remain within reference ranges.",
+      "qualifiers": {
+        "polarity": "neutral",
+        "directionality": "undirected",
+        "directness": "unknown"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-009",
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D09"
+      ]
+    },
+    {
+      "id": "DMR-HT-027",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-SUBCLINICAL-HYPOTHYROIDISM",
+      "relationship_type": "associated_with",
+      "description": "Hashimoto thyroiditis can be associated with subclinical primary hypothyroidism.",
+      "qualifiers": {
+        "polarity": "neutral",
+        "directionality": "undirected",
+        "directness": "unknown"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-009",
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D09"
+      ]
+    },
+    {
+      "id": "DMR-HT-028",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-OVERT-HYPOTHYROIDISM",
+      "relationship_type": "associated_with",
+      "description": "Hashimoto thyroiditis can cause progressive loss of thyroid function and overt primary hypothyroidism.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "indirect"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-009",
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D08",
+        "D09"
+      ]
+    },
+    {
+      "id": "DMR-HT-029",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-TRANSIENT-THYROTOXICOSIS",
+      "relationship_type": "associated_with",
+      "description": "A transient thyrotoxic phase can occur in some cases of Hashimoto thyroiditis due to release of stored thyroid hormones from damaged follicles.",
+      "qualifiers": {
+        "polarity": "neutral",
+        "directionality": "undirected",
+        "directness": "unknown"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-009"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D08",
+        "D09"
+      ]
+    },
+    {
+      "id": "DMR-HT-030",
+      "source_id": "DME-SUBCLINICAL-HYPOTHYROIDISM",
+      "target_id": "DME-ELEVATED-TSH",
+      "relationship_type": "characterized_by",
+      "description": "Subclinical primary hypothyroidism is characterized by elevated TSH with free T4 within the reference interval.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D10"
+      ]
+    },
+    {
+      "id": "DMR-HT-031",
+      "source_id": "DME-SUBCLINICAL-HYPOTHYROIDISM",
+      "target_id": "DME-NORMAL-FT4",
+      "relationship_type": "characterized_by",
+      "description": "Subclinical primary hypothyroidism retains free T4 within the applicable reference interval.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D10"
+      ]
+    },
+    {
+      "id": "DMR-HT-032",
+      "source_id": "DME-OVERT-HYPOTHYROIDISM",
+      "target_id": "DME-ELEVATED-TSH",
+      "relationship_type": "characterized_by",
+      "description": "Overt primary hypothyroidism typically presents with elevated TSH.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D10"
+      ]
+    },
+    {
+      "id": "DMR-HT-033",
+      "source_id": "DME-OVERT-HYPOTHYROIDISM",
+      "target_id": "DME-LOW-FT4",
+      "relationship_type": "characterized_by",
+      "description": "Overt primary hypothyroidism is characterized by free T4 below the applicable reference interval.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-010"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D07",
+        "D10"
+      ]
     }
   ],
   "evidence": [
@@ -1075,6 +1625,121 @@
         "status": "unreviewed",
         "notes": "Use as a synthesis source, not as a substitute for primary evidence."
       }
+    },
+    {
+      "id": "DMEV-HT-008",
+      "source": {
+        "source_type": "publication",
+        "title": "Thyroid Stimulating Hormone and Thyroid Hormones (Triiodothyronine and Thyroxine): An American Thyroid Association-Commissioned Review of Current Clinical and Laboratory Status",
+        "publication_year": 2023,
+        "doi": "10.1089/thy.2023.0169",
+        "url": "https://doi.org/10.1089/thy.2023.0169"
+      },
+      "finding": "Review describes pituitary TSH regulation of thyroid hormone production, thyroid secretion of predominantly T4, and peripheral conversion of T4 to T3.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Human",
+      "model": "Review of human thyroid physiology and clinical laboratory evidence",
+      "method": "Commissioned literature review",
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "relationship_refs": [
+        "DMR-HT-020",
+        "DMR-HT-021",
+        "DMR-HT-023",
+        "DMR-HT-024",
+        "DMR-HT-025"
+      ],
+      "limitations": [
+        "General thyroid physiology review rather than a Hashimoto-specific experimental study.",
+        "Does not independently establish the disease-specific mechanism of thyroid follicular injury."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Commissioned review; underlying physiology evidence has not been independently graded here."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Physiology reference for the hypothalamic-pituitary-thyroid axis and hormone conversion."
+      }
+    },
+    {
+      "id": "DMEV-HT-009",
+      "source": {
+        "source_type": "publication",
+        "title": "Hashimoto thyroiditis: an evidence-based guide to etiology, diagnosis and treatment",
+        "publication_year": 2022,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478900/"
+      },
+      "finding": "Review describes euthyroid, hypothyroid and thyrotoxic presentations of Hashimoto thyroiditis. Thyrotoxicosis may result from release of stored hormones from damaged follicles, while progressive loss of functioning thyroid tissue can result in hypothyroidism.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Human and experimental literature",
+      "model": "Review of clinical and experimental literature",
+      "method": "Evidence-based literature review",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-022",
+        "DMR-HT-026",
+        "DMR-HT-027",
+        "DMR-HT-028",
+        "DMR-HT-029"
+      ],
+      "limitations": [
+        "Secondary synthesis rather than an individual primary study.",
+        "Clinical trajectories vary between patients and should not be interpreted as an inevitable sequence."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Review-level evidence; individual primary studies require separate curation."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Supports multiple possible thyroid functional states in Hashimoto thyroiditis."
+      }
+    },
+    {
+      "id": "DMEV-HT-010",
+      "source": {
+        "source_type": "guideline",
+        "title": "Thyroid disease: assessment and management",
+        "publication_year": 2019,
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK550859/"
+      },
+      "finding": "Clinical guidance describes the use of TSH and free T4 to assess thyroid dysfunction. Elevated TSH with normal free T4 is consistent with subclinical primary hypothyroidism, while elevated TSH with low free T4 is consistent with overt primary hypothyroidism.",
+      "interpretation": "supports",
+      "evidence_class": "clinical_guideline",
+      "organism": "Human",
+      "model": "Clinical assessment and management guidance",
+      "method": "Evidence-based guideline development",
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "relationship_refs": [
+        "DMR-HT-030",
+        "DMR-HT-031",
+        "DMR-HT-032",
+        "DMR-HT-033"
+      ],
+      "limitations": [
+        "Guidance addresses thyroid dysfunction generally rather than Hashimoto thyroiditis alone.",
+        "Interpretation requires appropriate laboratory reference intervals and consideration of central thyroid dysfunction."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Guideline source; recommendations have not been independently regraded."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Clinical classification reference for TSH and free T4 patterns."
+      }
     }
   ],
   "contexts": [
@@ -1282,6 +1947,52 @@
         "DMEV-HT-005",
         "DMEV-HT-006",
         "DMEV-HT-007"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-THYROID-HORMONE-SYNTHESIS",
+      "name": "Thyroid hormone synthesis and secretion",
+      "process_type": "physiological_process",
+      "description": "TSH-regulated synthesis and secretion of thyroid hormones by thyroid follicular cells, principally T4 and smaller amounts of T3.",
+      "participant_refs": [
+        "DME-THYROCYTE",
+        "DME-TSH",
+        "DME-T4",
+        "DME-T3"
+      ],
+      "relationship_refs": [
+        "DMR-HT-021",
+        "DMR-HT-022",
+        "DMR-HT-023"
+      ],
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008",
+        "DMEV-HT-009"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-PERIPHERAL-T4-T3-CONVERSION",
+      "name": "Peripheral T4-to-T3 conversion",
+      "process_type": "physiological_process",
+      "description": "Peripheral enzymatic deiodination of T4 to produce T3 in tissues outside the thyroid gland.",
+      "participant_refs": [
+        "DME-T4",
+        "DME-T3"
+      ],
+      "relationship_refs": [
+        "DMR-HT-024",
+        "DMR-HT-025"
+      ],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-008"
       ],
       "status": "proposed"
     }
