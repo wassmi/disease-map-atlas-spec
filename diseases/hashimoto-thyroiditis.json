@@ -2,21 +2,21 @@
   "id": "DMA-HASHIMOTO-001",
   "name": "Hashimoto Thyroiditis",
   "description": "An evidence-linked disease map representing the genetic, immunological, molecular, cellular, tissue, physiological, and clinical mechanisms of Hashimoto thyroiditis.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "created": "2026-12-05",
   "updated": "2026-12-05",
   "disease_ref": "DME-HASHIMOTO",
   "scope": [
-    "etiology",
-    "molecular",
     "cellular",
-    "tissue",
-    "organ",
-    "physiological",
     "clinical",
     "diagnostic",
+    "etiology",
+    "knowledge_gaps",
+    "molecular",
+    "organ",
+    "physiological",
     "therapeutic",
-    "knowledge_gaps"
+    "tissue"
   ],
   "entities": [
     {
@@ -567,6 +567,286 @@
       "status": "draft",
       "domains": [
         "D10"
+      ]
+    },
+    {
+      "id": "DME-GENETIC-SUSCEPTIBILITY",
+      "entity_type": "risk_factor",
+      "name": "Genetic susceptibility to autoimmune thyroid disease",
+      "description": "Inherited genetic variation can contribute to susceptibility to autoimmune thyroid disease.",
+      "status": "draft",
+      "domains": [
+        "D02",
+        "D08"
+      ]
+    },
+    {
+      "id": "DME-FAMILY-HISTORY",
+      "entity_type": "risk_factor",
+      "name": "Family history of autoimmune thyroid disease",
+      "description": "A family history can indicate shared genetic and environmental susceptibility.",
+      "status": "draft",
+      "domains": [
+        "D02",
+        "D08"
+      ]
+    },
+    {
+      "id": "DME-FEMALE-SEX",
+      "entity_type": "risk_factor",
+      "name": "Female sex",
+      "description": "Hashimoto thyroiditis is more frequently diagnosed in women; this is an epidemiological association, not a sufficient cause.",
+      "status": "draft",
+      "domains": [
+        "D02",
+        "D08"
+      ]
+    },
+    {
+      "id": "DME-IODINE-EXCESS",
+      "entity_type": "risk_factor",
+      "name": "Excessive iodine exposure",
+      "description": "High iodine exposure has been associated with thyroid autoimmunity in susceptible populations; effects depend on exposure and context.",
+      "status": "draft",
+      "domains": [
+        "D02",
+        "D08"
+      ]
+    },
+    {
+      "id": "DME-FATIGUE",
+      "entity_type": "symptom",
+      "name": "Fatigue",
+      "description": "A nonspecific symptom that may occur in hypothyroidism.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-COLD-INTOLERANCE",
+      "entity_type": "symptom",
+      "name": "Cold intolerance",
+      "description": "Increased sensitivity to cold that may occur with thyroid hormone deficiency.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-CONSTIPATION",
+      "entity_type": "symptom",
+      "name": "Constipation",
+      "description": "Reduced bowel motility may contribute to constipation in hypothyroidism.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-WEIGHT-GAIN",
+      "entity_type": "symptom",
+      "name": "Weight gain",
+      "description": "Weight gain can occur in hypothyroidism but is nonspecific.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-DRY-SKIN",
+      "entity_type": "symptom",
+      "name": "Dry skin",
+      "description": "A possible manifestation of thyroid hormone deficiency.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-HAIR-CHANGES",
+      "entity_type": "symptom",
+      "name": "Hair changes",
+      "description": "Hair thinning or coarse hair may occur in hypothyroidism.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-BRADYCARDIA",
+      "entity_type": "clinical_finding",
+      "name": "Bradycardia",
+      "description": "A slower-than-expected heart rate that may occur in clinically significant hypothyroidism.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-GOITER",
+      "entity_type": "clinical_finding",
+      "name": "Goiter",
+      "description": "Enlargement of the thyroid gland, which may occur in Hashimoto thyroiditis.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-THYROID-FUNCTION-TEST",
+      "entity_type": "diagnostic_test",
+      "name": "Thyroid function testing",
+      "description": "Laboratory assessment of thyroid function, commonly including TSH and free T4.",
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-TSH-TEST",
+      "entity_type": "diagnostic_test",
+      "name": "Serum TSH measurement",
+      "description": "Measurement of circulating thyroid-stimulating hormone.",
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-FT4-TEST",
+      "entity_type": "diagnostic_test",
+      "name": "Serum free T4 measurement",
+      "description": "Measurement of circulating unbound thyroxine.",
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-TPOAB-TEST",
+      "entity_type": "diagnostic_test",
+      "name": "Thyroid peroxidase antibody test",
+      "description": "Measurement of circulating antibodies directed against thyroid peroxidase.",
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-TGAB-TEST",
+      "entity_type": "diagnostic_test",
+      "name": "Thyroglobulin antibody test",
+      "description": "Measurement of circulating antibodies directed against thyroglobulin.",
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-THYROID-ULTRASOUND",
+      "entity_type": "diagnostic_test",
+      "name": "Thyroid ultrasound",
+      "description": "Imaging used to assess thyroid structure, including gland size, echotexture, and nodules.",
+      "status": "draft",
+      "domains": [
+        "D10"
+      ]
+    },
+    {
+      "id": "DME-LEVOTHYROXINE",
+      "entity_type": "intervention",
+      "name": "Levothyroxine",
+      "description": "Synthetic thyroxine used as thyroid hormone replacement in hypothyroidism.",
+      "status": "draft",
+      "domains": [
+        "D11"
+      ]
+    },
+    {
+      "id": "DME-BETA-BLOCKER",
+      "entity_type": "intervention",
+      "name": "Beta-adrenergic blocker",
+      "description": "A class of medicines that may be used for symptomatic control of adrenergic symptoms during transient thyrotoxicosis.",
+      "status": "draft",
+      "domains": [
+        "D11"
+      ]
+    },
+    {
+      "id": "DME-CELIAC-DISEASE",
+      "entity_type": "disease",
+      "name": "Celiac disease",
+      "description": "An immune-mediated disorder triggered by dietary gluten and associated with autoimmune thyroid disease.",
+      "status": "draft",
+      "domains": [
+        "D03",
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-TYPE1-DIABETES",
+      "entity_type": "disease",
+      "name": "Type 1 diabetes mellitus",
+      "description": "An autoimmune disease that can coexist with autoimmune thyroid disease.",
+      "status": "draft",
+      "domains": [
+        "D03",
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-PERNICIOUS-ANEMIA",
+      "entity_type": "disease",
+      "name": "Pernicious anemia",
+      "description": "An autoimmune condition associated with vitamin B12 deficiency and autoimmune gastritis.",
+      "status": "draft",
+      "domains": [
+        "D03",
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "entity_type": "physiological_dysfunction",
+      "name": "Thyroid hormone deficiency",
+      "description": "Insufficient circulating thyroid hormone availability for normal physiological requirements.",
+      "status": "draft",
+      "domains": [
+        "D06",
+        "D07"
+      ]
+    },
+    {
+      "id": "DME-THYROTOXIC-SYMPTOMS",
+      "entity_type": "phenotype",
+      "name": "Transient thyrotoxic manifestations",
+      "description": "Symptoms caused by temporary release of stored thyroid hormones during inflammatory thyroid injury.",
+      "status": "draft",
+      "domains": [
+        "D09"
+      ]
+    },
+    {
+      "id": "DME-THYROID-STRUCTURAL-CHANGE",
+      "entity_type": "pathological_feature",
+      "name": "Structural changes of the thyroid gland",
+      "description": "Ultrasound or pathological changes may include heterogeneous echotexture and reduced echogenicity.",
+      "status": "draft",
+      "domains": [
+        "D06",
+        "D07"
+      ]
+    },
+    {
+      "id": "DME-THYROID-FUNCTION-MONITORING",
+      "entity_type": "biological_process",
+      "name": "Thyroid function monitoring",
+      "description": "Longitudinal assessment of thyroid function using biochemical testing.",
+      "status": "draft",
+      "domains": [
+        "D06",
+        "D07"
       ]
     }
   ],
@@ -1343,6 +1623,874 @@
         "D07",
         "D10"
       ]
+    },
+    {
+      "id": "DMR-HT-034",
+      "source_id": "DME-GENETIC-SUSCEPTIBILITY",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "predisposes_to",
+      "description": "Genetic susceptibility contributes to the probability of developing Hashimoto thyroiditis.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-035",
+      "source_id": "DME-FAMILY-HISTORY",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Family history is associated with increased susceptibility to autoimmune thyroid disease.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.65
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-036",
+      "source_id": "DME-FEMALE-SEX",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Hashimoto thyroiditis is more frequently observed in women.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.85
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-037",
+      "source_id": "DME-IODINE-EXCESS",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Excessive iodine exposure has been associated with autoimmune thyroid disease in susceptible populations.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.65
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-038",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-GOITER",
+      "relationship_type": "manifests_as",
+      "description": "Thyroid enlargement may occur in Hashimoto thyroiditis but is not present in every patient.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-039",
+      "source_id": "DME-OVERT-HYPOTHYROIDISM",
+      "target_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "relationship_type": "characterized_by",
+      "description": "Overt primary hypothyroidism is characterized by thyroid hormone deficiency with elevated TSH in the usual primary thyroid failure pattern.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-040",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-FATIGUE",
+      "relationship_type": "manifests_as",
+      "description": "Thyroid hormone deficiency may manifest with fatigue.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-041",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-COLD-INTOLERANCE",
+      "relationship_type": "manifests_as",
+      "description": "Thyroid hormone deficiency may manifest with cold intolerance.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.8
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-042",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-CONSTIPATION",
+      "relationship_type": "manifests_as",
+      "description": "Thyroid hormone deficiency may contribute to constipation.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-043",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-WEIGHT-GAIN",
+      "relationship_type": "manifests_as",
+      "description": "Thyroid hormone deficiency may contribute to weight gain.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.65
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-044",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-DRY-SKIN",
+      "relationship_type": "manifests_as",
+      "description": "Dry skin may occur in hypothyroidism.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-045",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-HAIR-CHANGES",
+      "relationship_type": "manifests_as",
+      "description": "Hair changes may occur in hypothyroidism.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.65
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-046",
+      "source_id": "DME-THYROID-HORMONE-DEFICIENCY",
+      "target_id": "DME-BRADYCARDIA",
+      "relationship_type": "manifests_as",
+      "description": "Bradycardia may occur in clinically significant hypothyroidism.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.7
+      },
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-047",
+      "source_id": "DME-THYROID-FUNCTION-TEST",
+      "target_id": "DME-TSH-TEST",
+      "relationship_type": "part_of",
+      "description": "TSH measurement is a component of thyroid function testing.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-048",
+      "source_id": "DME-THYROID-FUNCTION-TEST",
+      "target_id": "DME-FT4-TEST",
+      "relationship_type": "part_of",
+      "description": "Free T4 measurement is a component of thyroid function testing.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-049",
+      "source_id": "DME-TSH",
+      "target_id": "DME-TSH-TEST",
+      "relationship_type": "measured_by",
+      "description": "Circulating TSH is measured using a serum TSH assay.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-050",
+      "source_id": "DME-FT4",
+      "target_id": "DME-FT4-TEST",
+      "relationship_type": "measured_by",
+      "description": "Circulating free T4 is measured using a free thyroxine assay.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-051",
+      "source_id": "DME-TPOAB",
+      "target_id": "DME-TPOAB-TEST",
+      "relationship_type": "measured_by",
+      "description": "Anti-TPO antibodies are detected using a thyroid peroxidase antibody assay.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-052",
+      "source_id": "DME-TGAB",
+      "target_id": "DME-TGAB-TEST",
+      "relationship_type": "measured_by",
+      "description": "Anti-thyroglobulin antibodies are detected using a thyroglobulin antibody assay.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.9
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-053",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-TPOAB",
+      "relationship_type": "associated_with",
+      "description": "Anti-TPO antibody positivity is strongly associated with Hashimoto thyroiditis but is not, by itself, a measure of thyroid functional status.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-054",
+      "source_id": "DME-HASHIMOTO",
+      "target_id": "DME-THYROID-ULTRASOUND",
+      "relationship_type": "diagnosed_by",
+      "description": "Ultrasound may support assessment in selected cases, including diagnostic uncertainty or suspected seronegative disease; it is not required in every case.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-055",
+      "source_id": "DME-THYROID-STRUCTURAL-CHANGE",
+      "target_id": "DME-THYROID-ULTRASOUND",
+      "relationship_type": "measured_by",
+      "description": "Thyroid structural changes can be assessed using ultrasound imaging.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.9
+      },
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-056",
+      "source_id": "DME-LEVOTHYROXINE",
+      "target_id": "DME-OVERT-HYPOTHYROIDISM",
+      "relationship_type": "treats",
+      "description": "Levothyroxine is thyroid hormone replacement used to treat primary hypothyroidism.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.98
+      },
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-014"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-057",
+      "source_id": "DME-LEVOTHYROXINE",
+      "target_id": "DME-SUBCLINICAL-HYPOTHYROIDISM",
+      "relationship_type": "treats",
+      "description": "Levothyroxine may be considered for selected people with subclinical hypothyroidism according to biochemical results and clinical context.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.85
+      },
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-014"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-058",
+      "source_id": "DME-BETA-BLOCKER",
+      "target_id": "DME-THYROTOXIC-SYMPTOMS",
+      "relationship_type": "ameliorates",
+      "description": "Beta blockers may provide symptomatic control during transient thyrotoxic manifestations.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-059",
+      "source_id": "DME-CELIAC-DISEASE",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Celiac disease and autoimmune thyroid disease can coexist.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-060",
+      "source_id": "DME-TYPE1-DIABETES",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Type 1 diabetes and autoimmune thyroid disease can coexist as autoimmune conditions.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.75
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-061",
+      "source_id": "DME-PERNICIOUS-ANEMIA",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Pernicious anemia and autoimmune thyroid disease can coexist.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.7
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-062",
+      "source_id": "DME-TSH-TEST",
+      "target_id": "DME-THYROID-FUNCTION-MONITORING",
+      "relationship_type": "participates_in",
+      "description": "TSH measurement is used in longitudinal monitoring of thyroid function.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.95
+      },
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-014"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-063",
+      "source_id": "DME-FT4-TEST",
+      "target_id": "DME-THYROID-FUNCTION-MONITORING",
+      "relationship_type": "participates_in",
+      "description": "Free T4 measurement may complement TSH monitoring in selected clinical circumstances.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.9
+      },
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-014"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
+    },
+    {
+      "id": "DMR-HT-064",
+      "source_id": "DME-THYROID-FUNCTION-MONITORING",
+      "target_id": "DME-LEVOTHYROXINE",
+      "relationship_type": "modifies",
+      "description": "Thyroid function monitoring informs adjustment of thyroid hormone replacement.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown",
+        "necessity": "not_assessed",
+        "sufficiency": "not_assessed",
+        "temporal_order": "unknown",
+        "confidence": 0.9
+      },
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-014"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D09",
+        "D10",
+        "D11"
+      ]
     }
   ],
   "evidence": [
@@ -1740,6 +2888,178 @@
         "status": "unreviewed",
         "notes": "Clinical classification reference for TSH and free T4 patterns."
       }
+    },
+    {
+      "id": "DMEV-HT-011",
+      "source": {
+        "source_type": "publication",
+        "title": "Hashimoto thyroiditis: an evidence-based guide to etiology, diagnosis and treatment",
+        "authors": [
+          "Joanna Klubo-Gwiezdzinska",
+          "Leonard Wartofsky"
+        ],
+        "publication_year": 2022,
+        "journal": "Polish Archives of Internal Medicine",
+        "doi": "10.20452/pamw.16222",
+        "pmid": "35243857",
+        "pmcid": "PMC9478900",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478900/"
+      },
+      "finding": "Reviews genetic and environmental susceptibility, immune mechanisms, clinical functional states, diagnostic approaches, associated conditions, and management of Hashimoto thyroiditis.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Homo sapiens",
+      "model": "Clinical and mechanistic literature review",
+      "method": "Narrative synthesis of published clinical and experimental studies",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-CLINICAL",
+        "DMC-HT-DIAGNOSTIC",
+        "DMC-HT-TREATMENT",
+        "DMC-HT-PREGNANCY"
+      ],
+      "relationship_refs": [
+        "DMR-HT-034",
+        "DMR-HT-035",
+        "DMR-HT-036",
+        "DMR-HT-037",
+        "DMR-HT-038",
+        "DMR-HT-039",
+        "DMR-HT-040",
+        "DMR-HT-041",
+        "DMR-HT-042",
+        "DMR-HT-043",
+        "DMR-HT-044",
+        "DMR-HT-045",
+        "DMR-HT-046",
+        "DMR-HT-052",
+        "DMR-HT-053",
+        "DMR-HT-058",
+        "DMR-HT-059",
+        "DMR-HT-060",
+        "DMR-HT-061"
+      ],
+      "limitations": [
+        "Narrative review; underlying studies vary in design and quality.",
+        "Associations with environmental exposures do not establish causation.",
+        "Clinical recommendations should be interpreted alongside current guidelines."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_notes": "Evidence record has not undergone independent formal quality appraisal."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Source metadata recorded; individual claims require curator review."
+      }
+    },
+    {
+      "id": "DMEV-HT-012",
+      "source": {
+        "source_type": "other",
+        "title": "Hashimoto's Disease",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease"
+      },
+      "finding": "Describes clinical assessment and blood testing for thyroid hormones, TSH, and thyroid peroxidase antibodies; ultrasound may be considered when clinical suspicion remains despite negative antibodies.",
+      "interpretation": "supports",
+      "evidence_class": "expert_consensus",
+      "organism": "Homo sapiens",
+      "model": "Clinical health information",
+      "method": "Evidence-informed clinical information resource",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-CLINICAL",
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "relationship_refs": [
+        "DMR-HT-047",
+        "DMR-HT-048",
+        "DMR-HT-049",
+        "DMR-HT-050",
+        "DMR-HT-051",
+        "DMR-HT-054",
+        "DMR-HT-055"
+      ],
+      "limitations": [
+        "Patient information resource rather than a primary research study.",
+        "Does not provide an individual diagnostic algorithm for every clinical context."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed"
+      },
+      "curation": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "DMEV-HT-013",
+      "source": {
+        "source_type": "expert_consensus",
+        "title": "Hashimoto's Thyroiditis",
+        "url": "https://www.thyroid.org/hashimotos-thyroiditis/"
+      },
+      "finding": "Describes the variable presentation of Hashimoto thyroiditis, diagnosis using thyroid function and antibody testing, the possible role of ultrasound, and monitoring of TSH rather than repeated antibody measurements.",
+      "interpretation": "supports",
+      "evidence_class": "expert_consensus",
+      "organism": "Homo sapiens",
+      "model": "Clinical patient guidance",
+      "method": "Professional society educational guidance",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-CLINICAL",
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "relationship_refs": [],
+      "limitations": [
+        "Educational guidance; not a primary clinical trial.",
+        "Clinical decisions require individual assessment."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed"
+      },
+      "curation": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "DMEV-HT-014",
+      "source": {
+        "source_type": "guideline",
+        "title": "Thyroid disease: assessment and management",
+        "publication_year": 2019,
+        "journal": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      },
+      "finding": "Recommends levothyroxine as first-line treatment for primary hypothyroidism, TSH-based monitoring during treatment, and context-dependent consideration of treatment for subclinical hypothyroidism. Recommends against routinely repeating TPO antibody measurements in adults.",
+      "interpretation": "supports",
+      "evidence_class": "clinical_guideline",
+      "organism": "Homo sapiens",
+      "model": "Clinical practice guideline",
+      "method": "Evidence review and guideline recommendation development",
+      "context_refs": [
+        "DMC-HT-CLINICAL",
+        "DMC-HT-DIAGNOSTIC",
+        "DMC-HT-TREATMENT"
+      ],
+      "relationship_refs": [
+        "DMR-HT-056",
+        "DMR-HT-057",
+        "DMR-HT-062",
+        "DMR-HT-063",
+        "DMR-HT-064"
+      ],
+      "limitations": [
+        "Guideline recommendations are jurisdiction-specific.",
+        "Recommendations may be updated; check the current guideline before clinical use.",
+        "Not every recommendation applies to pregnancy or every special population."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_notes": "Guideline methodology has not been independently appraised within this map."
+      },
+      "curation": {
+        "status": "unreviewed"
+      }
     }
   ],
   "contexts": [
@@ -1769,6 +3089,58 @@
         "assay": "not_reported"
       },
       "notes": "Tissue context for thyroid infiltration and follicular cell injury. Specific tissue samples and methods remain to be curated."
+    },
+    {
+      "id": "DMC-HT-CLINICAL",
+      "disease_ref": "DME-HASHIMOTO",
+      "species": "Homo sapiens",
+      "population": "People with Hashimoto thyroiditis",
+      "condition": "Clinical manifestations and thyroid functional states",
+      "field_status": {
+        "age": "not_reported",
+        "sex": "not_reported",
+        "disease_stage": "not_reported"
+      },
+      "notes": "Clinical manifestations and functional outcomes vary between individuals."
+    },
+    {
+      "id": "DMC-HT-DIAGNOSTIC",
+      "disease_ref": "DME-HASHIMOTO",
+      "species": "Homo sapiens",
+      "population": "People undergoing evaluation for suspected thyroid dysfunction or autoimmune thyroiditis",
+      "condition": "Clinical laboratory testing and thyroid imaging",
+      "field_status": {
+        "age": "not_reported",
+        "sex": "not_reported",
+        "disease_stage": "not_reported"
+      },
+      "notes": "Interpret laboratory results using appropriate assay-specific and population-specific reference intervals."
+    },
+    {
+      "id": "DMC-HT-TREATMENT",
+      "disease_ref": "DME-HASHIMOTO",
+      "species": "Homo sapiens",
+      "population": "People with primary hypothyroidism associated with Hashimoto thyroiditis",
+      "condition": "Thyroid hormone replacement and biochemical monitoring",
+      "field_status": {
+        "age": "not_reported",
+        "sex": "not_reported",
+        "disease_stage": "not_reported"
+      },
+      "notes": "Treatment decisions depend on thyroid function, clinical circumstances, age, pregnancy status, and other individual factors."
+    },
+    {
+      "id": "DMC-HT-PREGNANCY",
+      "disease_ref": "DME-HASHIMOTO",
+      "species": "Homo sapiens",
+      "population": "Pregnant people with thyroid autoimmunity or thyroid dysfunction",
+      "condition": "Pregnancy-specific thyroid assessment and management",
+      "field_status": {
+        "age": "not_reported",
+        "sex": "not_applicable",
+        "disease_stage": "not_reported"
+      },
+      "notes": "Pregnancy requires pregnancy-specific interpretation of thyroid function and clinical management."
     }
   ],
   "processes": [
@@ -1995,6 +3367,155 @@
         "DMEV-HT-008"
       ],
       "status": "proposed"
+    },
+    {
+      "id": "DME-HT-CLINICAL-ASSESSMENT",
+      "name": "Clinical assessment of Hashimoto thyroiditis",
+      "process_type": "physiological_process",
+      "description": "Clinical evaluation integrating history, examination, thyroid function tests, and thyroid autoantibodies, with imaging in selected cases.",
+      "participant_refs": [
+        "DME-HASHIMOTO",
+        "DME-TSH",
+        "DME-T4",
+        "DME-TPOAB",
+        "DME-THYROID-FUNCTION-TEST",
+        "DME-THYROID-ULTRASOUND"
+      ],
+      "steps": [
+        {
+          "step_id": "HT-ASSESS-1",
+          "description": "Assess symptoms, history, and thyroid examination.",
+          "participant_refs": [
+            "DME-HASHIMOTO",
+            "DME-GOITER"
+          ]
+        },
+        {
+          "step_id": "HT-ASSESS-2",
+          "description": "Measure TSH and, when indicated, free thyroid hormone concentrations.",
+          "participant_refs": [
+            "DME-TSH",
+            "DME-T4",
+            "DME-THYROID-FUNCTION-TEST"
+          ]
+        },
+        {
+          "step_id": "HT-ASSESS-3",
+          "description": "Assess thyroid autoantibodies when clinically indicated.",
+          "participant_refs": [
+            "DME-TPOAB",
+            "DME-TGAB"
+          ]
+        },
+        {
+          "step_id": "HT-ASSESS-4",
+          "description": "Use thyroid ultrasound selectively when structural assessment or diagnostic clarification is needed.",
+          "participant_refs": [
+            "DME-THYROID-ULTRASOUND"
+          ]
+        }
+      ],
+      "context_refs": [
+        "DMC-HT-DIAGNOSTIC"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-012",
+        "DMEV-HT-013"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-HT-THYROID-REPLACEMENT",
+      "name": "Thyroid hormone replacement and monitoring",
+      "process_type": "physiological_process",
+      "description": "Replacement of deficient thyroid hormone with levothyroxine and follow-up using thyroid function measurements.",
+      "participant_refs": [
+        "DME-LEVOTHYROXINE",
+        "DME-OVERT-HYPOTHYROIDISM",
+        "DME-TSH-TEST",
+        "DME-FT4-TEST",
+        "DME-THYROID-FUNCTION-MONITORING"
+      ],
+      "inputs": [
+        {
+          "entity_ref": "DME-LEVOTHYROXINE",
+          "role": "replacement hormone"
+        }
+      ],
+      "outputs": [
+        {
+          "entity_ref": "DME-EUTHYROID-STATE",
+          "role": "treatment goal when achievable"
+        }
+      ],
+      "steps": [
+        {
+          "step_id": "HT-TREAT-1",
+          "description": "Determine whether thyroid hormone replacement is indicated.",
+          "participant_refs": [
+            "DME-OVERT-HYPOTHYROIDISM"
+          ]
+        },
+        {
+          "step_id": "HT-TREAT-2",
+          "description": "Administer and individualize levothyroxine treatment.",
+          "participant_refs": [
+            "DME-LEVOTHYROXINE"
+          ]
+        },
+        {
+          "step_id": "HT-TREAT-3",
+          "description": "Monitor thyroid function and adjust treatment according to clinical context.",
+          "participant_refs": [
+            "DME-TSH-TEST",
+            "DME-FT4-TEST"
+          ]
+        }
+      ],
+      "context_refs": [
+        "DMC-HT-TREATMENT"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-014"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-HT-CLINICAL-MONITORING",
+      "name": "Monitoring thyroid function in euthyroid autoimmune thyroiditis",
+      "process_type": "physiological_process",
+      "description": "Periodic assessment of thyroid function in people with thyroid autoimmunity who do not currently have biochemical hypothyroidism.",
+      "participant_refs": [
+        "DME-HASHIMOTO",
+        "DME-EUTHYROID-STATE",
+        "DME-TSH-TEST",
+        "DME-THYROID-FUNCTION-MONITORING"
+      ],
+      "steps": [
+        {
+          "step_id": "HT-MONITOR-1",
+          "description": "Establish baseline thyroid function.",
+          "participant_refs": [
+            "DME-TSH-TEST",
+            "DME-FT4-TEST"
+          ]
+        },
+        {
+          "step_id": "HT-MONITOR-2",
+          "description": "Repeat thyroid function testing at an interval appropriate to the person's clinical context.",
+          "participant_refs": [
+            "DME-THYROID-FUNCTION-MONITORING"
+          ]
+        }
+      ],
+      "context_refs": [
+        "DMC-HT-CLINICAL"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-011",
+        "DMEV-HT-013"
+      ],
+      "status": "proposed"
     }
   ],
   "knowledge_gaps": [
@@ -2033,6 +3554,64 @@
       ],
       "priority": "high",
       "notes": "Longitudinal human studies and stage-specific tissue evidence are needed."
+    },
+    {
+      "id": "DMG-HT-003",
+      "description": "The relative contribution of individual genetic variants, gene-environment interactions, and epigenetic regulation to disease initiation and progression remains incompletely resolved.",
+      "related_entity_refs": [
+        "DME-GENETIC-SUSCEPTIBILITY",
+        "DME-IODINE-EXCESS",
+        "DME-HASHIMOTO"
+      ],
+      "related_relationship_refs": [
+        "DMR-HT-034",
+        "DMR-HT-037"
+      ],
+      "priority": "high",
+      "notes": "Associations should not be treated as deterministic predictors of disease."
+    },
+    {
+      "id": "DMG-HT-004",
+      "description": "The factors determining whether an individual remains euthyroid, develops subclinical hypothyroidism, or progresses to overt hypothyroidism require better longitudinal characterization.",
+      "related_entity_refs": [
+        "DME-EUTHYROID-STATE",
+        "DME-SUBCLINICAL-HYPOTHYROIDISM",
+        "DME-OVERT-HYPOTHYROIDISM",
+        "DME-TPOAB"
+      ],
+      "related_relationship_refs": [],
+      "priority": "high",
+      "notes": "Progression is variable and should not be represented as an inevitable sequence."
+    },
+    {
+      "id": "DMG-HT-005",
+      "description": "The clinical value of additional biomarkers beyond TSH, free T4, and thyroid autoantibodies for predicting disease progression and patient-important outcomes remains uncertain.",
+      "related_entity_refs": [
+        "DME-TSH",
+        "DME-T4",
+        "DME-TPOAB",
+        "DME-THYROID-FUNCTION-TEST"
+      ],
+      "related_relationship_refs": [],
+      "priority": "medium",
+      "notes": "Candidate biomarkers require validation in prospective clinical cohorts."
+    },
+    {
+      "id": "DMG-HT-006",
+      "description": "The mechanisms linking autoimmune thyroid disease with other autoimmune conditions, and the best strategies for risk-based comorbidity assessment, remain incompletely defined.",
+      "related_entity_refs": [
+        "DME-CELIAC-DISEASE",
+        "DME-TYPE1-DIABETES",
+        "DME-PERNICIOUS-ANEMIA",
+        "DME-HASHIMOTO"
+      ],
+      "related_relationship_refs": [
+        "DMR-HT-059",
+        "DMR-HT-060",
+        "DMR-HT-061"
+      ],
+      "priority": "medium",
+      "notes": "Co-occurrence does not establish direct causation between the diseases."
     }
   ],
   "curation": {
