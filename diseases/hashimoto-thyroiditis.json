@@ -1,0 +1,768 @@
+
+{
+  "id": "DMA-HASHIMOTO-001",
+  "name": "Hashimoto Thyroiditis",
+  "description": "An evidence-linked disease map representing the genetic, immunological, molecular, cellular, tissue, physiological, and clinical mechanisms of Hashimoto thyroiditis.",
+  "version": "0.1.0",
+  "created": "2026-12-05",
+  "updated": "2026-12-05",
+  "disease_ref": "DME-HASHIMOTO",
+  "scope": [
+    "etiology",
+    "molecular",
+    "cellular",
+    "tissue",
+    "organ",
+    "physiological",
+    "clinical",
+    "diagnostic",
+    "therapeutic",
+    "knowledge_gaps"
+  ],
+  "entities": [
+    {
+      "id": "DME-HASHIMOTO",
+      "entity_type": "disease",
+      "name": "Hashimoto thyroiditis",
+      "description": "Chronic autoimmune thyroid disease characterized by thyroid-directed immune responses and lymphocytic infiltration.",
+      "synonyms": [
+        "Hashimoto's thyroiditis",
+        "Chronic lymphocytic thyroiditis",
+        "Autoimmune thyroiditis"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "anatomical_target": "Thyroid gland",
+        "disease_category": "Autoimmune disease"
+      },
+      "status": "draft",
+      "domains": ["D01"]
+    },
+    {
+      "id": "DME-THYROID",
+      "entity_type": "organ",
+      "name": "Thyroid gland",
+      "description": "Endocrine organ targeted by autoimmune inflammation in Hashimoto thyroiditis.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D06", "D07"]
+    },
+    {
+      "id": "DME-DENDRITIC-CELL",
+      "entity_type": "cell_type",
+      "name": "Dendritic cell",
+      "description": "Antigen-presenting immune cell capable of presenting thyroid-derived antigens to T lymphocytes.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DME-CD4-TCELL",
+      "entity_type": "cell_type",
+      "name": "CD4-positive T cell",
+      "description": "Helper T lymphocyte involved in adaptive immune regulation and activation of other immune cells.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DME-CD8-TCELL",
+      "entity_type": "cell_type",
+      "name": "CD8-positive T cell",
+      "description": "Cytotoxic T lymphocyte implicated in thyroid follicular cell injury.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05", "D06"]
+    },
+    {
+      "id": "DME-B-CELL",
+      "entity_type": "cell_type",
+      "name": "B lymphocyte",
+      "description": "Adaptive immune cell involved in antigen presentation and antibody production.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DME-PLASMA-CELL",
+      "entity_type": "cell_type",
+      "name": "Plasma cell",
+      "description": "Differentiated antibody-secreting B-cell lineage.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DME-THYROCYTE",
+      "entity_type": "cell_type",
+      "name": "Thyroid follicular cell",
+      "description": "Thyroid epithelial cell responsible for thyroid hormone synthesis and storage.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05", "D06"]
+    },
+    {
+      "id": "DME-TPO",
+      "entity_type": "protein",
+      "name": "Thyroid peroxidase",
+      "description": "Thyroid enzyme involved in thyroid hormone biosynthesis and a major thyroid autoantigen.",
+      "synonyms": ["TPO"],
+      "identifiers": [
+        {
+          "namespace": "UniProt",
+          "value": "P07202"
+        }
+      ],
+      "status": "draft",
+      "domains": ["D04"]
+    },
+    {
+      "id": "DME-TG",
+      "entity_type": "protein",
+      "name": "Thyroglobulin",
+      "description": "Thyroid-specific protein that serves as a precursor and storage matrix for thyroid hormones and as an autoantigen.",
+      "synonyms": ["Tg"],
+      "identifiers": [
+        {
+          "namespace": "UniProt",
+          "value": "P01266"
+        }
+      ],
+      "status": "draft",
+      "domains": ["D04"]
+    },
+    {
+      "id": "DME-TPOAB",
+      "entity_type": "protein",
+      "name": "Anti-thyroid peroxidase antibody",
+      "description": "Autoantibody directed against thyroid peroxidase and commonly measured in the evaluation of autoimmune thyroid disease.",
+      "synonyms": ["TPOAb", "Anti-TPO"],
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D04", "D10"]
+    },
+    {
+      "id": "DME-TGAB",
+      "entity_type": "protein",
+      "name": "Anti-thyroglobulin antibody",
+      "description": "Autoantibody directed against thyroglobulin and used as a marker of thyroid autoimmunity.",
+      "synonyms": ["TgAb", "Anti-Tg"],
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D04", "D10"]
+    },
+    {
+      "id": "DME-AUTOREACTIVE-TCELL",
+      "entity_type": "cell_state",
+      "name": "Autoreactive T-cell state",
+      "description": "T-cell state in which lymphocytes recognize self-derived thyroid antigens.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DME-IMMUNE-TOLERANCE-LOSS",
+      "entity_type": "biological_process",
+      "name": "Loss of immune tolerance",
+      "description": "Failure of central or peripheral immune tolerance mechanisms to prevent or control self-reactive immune responses.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D02", "D05", "D08"]
+    },
+    {
+      "id": "DME-ANTIGEN-PRESENTATION",
+      "entity_type": "biological_process",
+      "name": "Thyroid autoantigen presentation",
+      "description": "Presentation of thyroid-derived antigenic material by antigen-presenting cells to T lymphocytes.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D04", "D05"]
+    },
+    {
+      "id": "DME-TCELL-ACTIVATION",
+      "entity_type": "biological_process",
+      "name": "Autoreactive T-cell activation",
+      "description": "Activation and expansion of T lymphocytes recognizing thyroid-associated self-antigens.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05", "D08"]
+    },
+    {
+      "id": "DME-BCELL-ACTIVATION",
+      "entity_type": "biological_process",
+      "name": "B-cell activation and antibody production",
+      "description": "Activation of autoreactive B lymphocytes and their differentiation into antibody-secreting plasma cells.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05", "D08"]
+    },
+    {
+      "id": "DME-THYROID-INFILTRATION",
+      "entity_type": "biological_process",
+      "name": "Lymphocytic thyroid infiltration",
+      "description": "Accumulation of lymphocytes and other immune cells within thyroid tissue.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05", "D06"]
+    },
+    {
+      "id": "DME-THYROCYTE-INJURY",
+      "entity_type": "biological_process",
+      "name": "Thyroid follicular cell injury",
+      "description": "Immune-associated injury to thyroid follicular cells through cellular and potentially antibody-associated mechanisms.",
+      "identifiers": [],
+      "status": "draft",
+      "domains": ["D05", "D06"]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "DMR-HT-001",
+      "source_id": "DME-IMMUNE-TOLERANCE-LOSS",
+      "target_id": "DME-AUTOREACTIVE-TCELL",
+      "relationship_type": "contributes_to",
+      "description": "Loss of immune tolerance permits the emergence or persistence of autoreactive T-cell responses.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D05", "D08"]
+    },
+    {
+      "id": "DMR-HT-002",
+      "source_id": "DME-DENDRITIC-CELL",
+      "target_id": "DME-ANTIGEN-PRESENTATION",
+      "relationship_type": "participates_in",
+      "description": "Dendritic cells participate in the presentation of thyroid-derived antigens.",
+      "qualifiers": {
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DMR-HT-003",
+      "source_id": "DME-ANTIGEN-PRESENTATION",
+      "target_id": "DME-CD4-TCELL",
+      "relationship_type": "activates",
+      "description": "Presentation of thyroid autoantigens can activate antigen-responsive CD4-positive T cells.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D04", "D05"]
+    },
+    {
+      "id": "DMR-HT-004",
+      "source_id": "DME-CD4-TCELL",
+      "target_id": "DME-TCELL-ACTIVATION",
+      "relationship_type": "participates_in",
+      "description": "CD4-positive T cells participate in thyroid-directed adaptive immune activation.",
+      "qualifiers": {
+        "directionality": "directed",
+        "directness": "unknown"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DMR-HT-005",
+      "source_id": "DME-CD4-TCELL",
+      "target_id": "DME-B-CELL",
+      "relationship_type": "activates",
+      "description": "Helper T-cell activity can support the activation and differentiation of autoreactive B cells.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "indirect"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-002"],
+      "status": "proposed",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DMR-HT-006",
+      "source_id": "DME-B-CELL",
+      "target_id": "DME-PLASMA-CELL",
+      "relationship_type": "differentiates_into",
+      "description": "Activated B lymphocytes can differentiate into antibody-secreting plasma cells.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-002"],
+      "status": "proposed",
+      "domains": ["D05"]
+    },
+    {
+      "id": "DMR-HT-007",
+      "source_id": "DME-PLASMA-CELL",
+      "target_id": "DME-TPOAB",
+      "relationship_type": "produces",
+      "description": "Autoreactive plasma cells produce anti-thyroid peroxidase antibodies.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D04", "D05"]
+    },
+    {
+      "id": "DMR-HT-008",
+      "source_id": "DME-PLASMA-CELL",
+      "target_id": "DME-TGAB",
+      "relationship_type": "produces",
+      "description": "Autoreactive plasma cells produce anti-thyroglobulin antibodies.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D04", "D05"]
+    },
+    {
+      "id": "DMR-HT-009",
+      "source_id": "DME-CD8-TCELL",
+      "target_id": "DME-THYROCYTE",
+      "relationship_type": "damages",
+      "description": "Cytotoxic CD8-positive T cells can contribute to thyroid follicular cell injury.",
+      "qualifiers": {
+        "polarity": "negative",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-THYROID"],
+      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D05", "D06"]
+    },
+    {
+      "id": "DMR-HT-010",
+      "source_id": "DME-THYROID-INFILTRATION",
+      "target_id": "DME-THYROID",
+      "relationship_type": "occurs_in",
+      "description": "Lymphocytic infiltration occurs within thyroid tissue in Hashimoto thyroiditis.",
+      "qualifiers": {
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-THYROID"],
+      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D05", "D06"]
+    },
+    {
+      "id": "DMR-HT-011",
+      "source_id": "DME-THYROCYTE-INJURY",
+      "target_id": "DME-THYROID",
+      "relationship_type": "occurs_in",
+      "description": "Immune-associated thyroid follicular cell injury occurs in the thyroid gland.",
+      "qualifiers": {
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": ["DMC-HT-THYROID"],
+      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "status": "proposed",
+      "domains": ["D06"]
+    },
+    {
+      "id": "DMR-HT-012",
+      "source_id": "DME-TPOAB",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Anti-thyroid peroxidase antibodies are strongly associated with Hashimoto thyroiditis and are commonly used as a serological marker.",
+      "qualifiers": {
+        "directionality": "undirected",
+        "directness": "unknown"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-002"],
+      "status": "proposed",
+      "domains": ["D01", "D10"]
+    },
+    {
+      "id": "DMR-HT-013",
+      "source_id": "DME-TGAB",
+      "target_id": "DME-HASHIMOTO",
+      "relationship_type": "associated_with",
+      "description": "Anti-thyroglobulin antibodies are associated with Hashimoto thyroiditis and may provide additional evidence of thyroid autoimmunity.",
+      "qualifiers": {
+        "directionality": "undirected",
+        "directness": "unknown"
+      },
+      "context_refs": ["DMC-HT-HUMAN"],
+      "evidence_refs": ["DMEV-HT-002"],
+      "status": "proposed",
+      "domains": ["D01", "D10"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "DMEV-HT-001",
+      "source": {
+        "source_type": "publication",
+        "title": "The Role of the Immune System in the Course of Hashimoto’s Thyroiditis: The Current State of Knowledge",
+        "publication_year": 2024,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241408/"
+      },
+      "finding": "Review-level synthesis describes genetic susceptibility, loss of immune tolerance, antigen-presenting cells, and changes in T-cell subsets including Th1, Th17, Tfh, cytotoxic T cells, and regulatory T cells.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Human",
+      "model": "Review of human and experimental literature",
+      "method": "Narrative literature review",
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "relationship_refs": [
+        "DMR-HT-001",
+        "DMR-HT-002",
+        "DMR-HT-003",
+        "DMR-HT-004",
+        "DMR-HT-005",
+        "DMR-HT-006"
+      ],
+      "limitations": [
+        "Secondary source rather than an individual primary experiment.",
+        "The review discusses heterogeneous studies and does not establish a universal temporal sequence."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Included as an initial literature entry; primary studies require separate curation."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Initial source record. Verify specific claims against primary studies before approval."
+      }
+    },
+    {
+      "id": "DMEV-HT-002",
+      "source": {
+        "source_type": "publication",
+        "title": "Hashimoto Thyroiditis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459262/"
+      },
+      "finding": "Clinical reference describes the roles of cellular and humoral immune responses, CD8-positive T-cell involvement in follicular cell injury, CD4-positive T-cell interactions with B cells, and anti-TPO and anti-thyroglobulin antibodies.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Human",
+      "model": "Clinical reference synthesis",
+      "method": "Clinical literature review",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-005",
+        "DMR-HT-006",
+        "DMR-HT-007",
+        "DMR-HT-008",
+        "DMR-HT-009",
+        "DMR-HT-010",
+        "DMR-HT-011",
+        "DMR-HT-012",
+        "DMR-HT-013"
+      ],
+      "limitations": [
+        "Secondary clinical reference.",
+        "Antibody positivity is not equivalent to proof that antibodies are the sole or primary cause of thyroid tissue destruction."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Useful clinical synthesis; underlying primary references should be curated individually."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Initial source record. Specific claims require primary-source review."
+      }
+    },
+    {
+      "id": "DMEV-HT-003",
+      "source": {
+        "source_type": "publication",
+        "title": "Hashimoto’s thyroiditis: pathophysiology and therapy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779332/"
+      },
+      "finding": "Recent review describes loss of immunological tolerance, autoreactive Th1 responses, thyroid lymphocytic infiltration, antigen presentation, B-cell activation, autoantibody production, and immune-mediated thyroid injury.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Human",
+      "model": "Review of human and experimental literature",
+      "method": "Narrative literature review",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-001",
+        "DMR-HT-002",
+        "DMR-HT-003",
+        "DMR-HT-004",
+        "DMR-HT-005",
+        "DMR-HT-006",
+        "DMR-HT-007",
+        "DMR-HT-008",
+        "DMR-HT-009",
+        "DMR-HT-010",
+        "DMR-HT-011"
+      ],
+      "limitations": [
+        "Secondary review rather than primary experimental evidence.",
+        "Some mechanistic pathways remain incompletely established in humans."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Initial literature entry; do not interpret review-level support as independent replication."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Initial source record. Review publication details and primary references before approval."
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "DMC-HT-HUMAN",
+      "disease_ref": "DME-HASHIMOTO",
+      "species": "Homo sapiens",
+      "population": "Human populations described in Hashimoto thyroiditis literature",
+      "field_status": {
+        "age": "not_reported",
+        "sex": "not_reported",
+        "disease_stage": "not_reported",
+        "cell_type": "not_reported"
+      },
+      "notes": "Broad human disease context. Individual study populations and demographic characteristics must be recorded separately when primary studies are curated."
+    },
+    {
+      "id": "DMC-HT-THYROID",
+      "disease_ref": "DME-HASHIMOTO",
+      "species": "Homo sapiens",
+      "organ": "Thyroid gland",
+      "tissue": "Thyroid tissue",
+      "field_status": {
+        "age": "not_reported",
+        "sex": "not_reported",
+        "disease_stage": "not_reported",
+        "assay": "not_reported"
+      },
+      "notes": "Tissue context for thyroid infiltration and follicular cell injury. Specific tissue samples and methods remain to be curated."
+    }
+  ],
+  "processes": [
+    {
+      "id": "DME-IMMUNE-TOLERANCE-LOSS",
+      "name": "Loss of immune tolerance",
+      "process_type": "biological_process",
+      "description": "Failure of central or peripheral tolerance mechanisms to prevent or control self-reactive immune responses.",
+      "participant_refs": [
+        "DME-AUTOREACTIVE-TCELL",
+        "DME-CD4-TCELL",
+        "DME-B-CELL"
+      ],
+      "relationship_refs": [
+        "DMR-HT-001"
+      ],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-ANTIGEN-PRESENTATION",
+      "name": "Thyroid autoantigen presentation",
+      "process_type": "biological_process",
+      "description": "Presentation of thyroid-derived antigenic material to antigen-responsive T lymphocytes.",
+      "participant_refs": [
+        "DME-DENDRITIC-CELL",
+        "DME-TPO",
+        "DME-TG",
+        "DME-CD4-TCELL"
+      ],
+      "relationship_refs": [
+        "DMR-HT-002",
+        "DMR-HT-003"
+      ],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-TCELL-ACTIVATION",
+      "name": "Autoreactive T-cell activation",
+      "process_type": "cellular_process",
+      "description": "Activation and expansion of T lymphocytes recognizing thyroid-associated self-antigens.",
+      "participant_refs": [
+        "DME-CD4-TCELL",
+        "DME-CD8-TCELL",
+        "DME-AUTOREACTIVE-TCELL"
+      ],
+      "relationship_refs": [
+        "DMR-HT-004",
+        "DMR-HT-009"
+      ],
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-BCELL-ACTIVATION",
+      "name": "B-cell activation and antibody production",
+      "process_type": "cellular_process",
+      "description": "Activation of autoreactive B lymphocytes and differentiation into antibody-secreting plasma cells.",
+      "participant_refs": [
+        "DME-CD4-TCELL",
+        "DME-B-CELL",
+        "DME-PLASMA-CELL",
+        "DME-TPOAB",
+        "DME-TGAB"
+      ],
+      "relationship_refs": [
+        "DMR-HT-005",
+        "DMR-HT-006",
+        "DMR-HT-007",
+        "DMR-HT-008"
+      ],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-THYROID-INFILTRATION",
+      "name": "Lymphocytic thyroid infiltration",
+      "process_type": "pathological_process",
+      "description": "Accumulation of lymphocytes and other immune cells within thyroid tissue.",
+      "participant_refs": [
+        "DME-CD4-TCELL",
+        "DME-CD8-TCELL",
+        "DME-B-CELL",
+        "DME-PLASMA-CELL",
+        "DME-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-010"
+      ],
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-THYROCYTE-INJURY",
+      "name": "Thyroid follicular cell injury",
+      "process_type": "pathological_process",
+      "description": "Immune-associated injury to thyroid follicular cells.",
+      "participant_refs": [
+        "DME-CD8-TCELL",
+        "DME-THYROCYTE",
+        "DME-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-009",
+        "DMR-HT-011"
+      ],
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "id": "DMG-HT-001",
+      "description": "The relative causal contributions of cytotoxic T-cell activity and antibody-associated mechanisms to thyroid follicular cell injury require further mechanistic resolution.",
+      "related_entity_refs": [
+        "DME-CD8-TCELL",
+        "DME-TPOAB",
+        "DME-TGAB",
+        "DME-THYROCYTE"
+      ],
+      "related_relationship_refs": [
+        "DMR-HT-007",
+        "DMR-HT-008",
+        "DMR-HT-009"
+      ],
+      "priority": "high",
+      "notes": "Do not assume that antibody positivity alone establishes the mechanism of tissue destruction."
+    },
+    {
+      "id": "DMG-HT-002",
+      "description": "The temporal sequence of immune tolerance failure, antigen presentation, lymphocyte activation, and thyroid tissue injury is not established as a universal sequence across patients.",
+      "related_entity_refs": [
+        "DME-IMMUNE-TOLERANCE-LOSS",
+        "DME-ANTIGEN-PRESENTATION",
+        "DME-CD4-TCELL",
+        "DME-CD8-TCELL",
+        "DME-B-CELL"
+      ],
+      "related_relationship_refs": [
+        "DMR-HT-001",
+        "DMR-HT-002",
+        "DMR-HT-003",
+        "DMR-HT-005"
+      ],
+      "priority": "high",
+      "notes": "Longitudinal human studies and stage-specific tissue evidence are needed."
+    }
+  ],
+  "curation": {
+    "status": "draft",
+    "notes": "Initial mechanistic module populated with review-level evidence. All assertions remain proposed and unreviewed. Primary studies must be curated before scientific approval."
+  }
+}

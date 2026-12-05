@@ -1,0 +1,206 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://disease-map-atlas.org/schemas/evidence.schema.json",
+  "title": "Disease Map Atlas Evidence",
+  "description": "Defines a source and its scientific findings relevant to one or more Atlas assertions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "source",
+    "finding",
+    "interpretation",
+    "evidence_class"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "title"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "publication",
+            "dataset",
+            "clinical_trial",
+            "database",
+            "guideline",
+            "expert_consensus",
+            "other"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "publication_year": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 2100
+        },
+        "journal": {
+          "type": "string"
+        },
+        "doi": {
+          "type": "string"
+        },
+        "pmid": {
+          "type": "string"
+        },
+        "pmcid": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "accession": {
+          "type": "string"
+        }
+      }
+    },
+    "finding": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Concise description of the finding reported by the source."
+    },
+    "interpretation": {
+      "type": "string",
+      "enum": [
+        "supports",
+        "contradicts",
+        "qualifies",
+        "no_effect",
+        "inconclusive"
+      ]
+    },
+    "evidence_class": {
+      "type": "string",
+      "enum": [
+        "human_genetic",
+        "human_observational",
+        "human_interventional",
+        "human_pathology",
+        "human_molecular",
+        "animal_in_vivo",
+        "in_vitro",
+        "organoid",
+        "ex_vivo",
+        "biochemical",
+        "computational",
+        "curated_database",
+        "clinical_guideline",
+        "expert_consensus", 
+        "narrative_review",
+        "systematic_review",
+        "meta_analysis"
+      ]
+    },
+    "organism": {
+      "type": "string",
+      "description": "Species or organism studied."
+    },
+    "model": {
+      "type": "string",
+      "description": "Experimental or computational model used."
+    },
+    "method": {
+      "type": "string",
+      "description": "Method or experimental technique used."
+    },
+    "context_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "default": []
+    },
+    "relationship_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "description": "Relationships this evidence record supports, contradicts, or qualifies.",
+      "default": []
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "quality_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "quality_level": {
+          "type": "string",
+          "enum": [
+            "high",
+            "moderate",
+            "low",
+            "very_low",
+            "not_assessed"
+          ],
+          "default": "not_assessed"
+        },
+        "assessment_method": {
+          "type": "string"
+        },
+        "assessment_notes": {
+          "type": "string"
+        }
+      }
+    },
+    "curation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "unreviewed",
+            "reviewed",
+            "approved",
+            "rejected"
+          ],
+          "default": "unreviewed"
+        },
+        "curator": {
+          "type": "string"
+        },
+        "reviewer": {
+          "type": "string"
+        },
+        "curation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
