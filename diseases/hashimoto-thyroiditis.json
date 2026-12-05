@@ -1,4 +1,3 @@
-
 {
   "id": "DMA-HASHIMOTO-001",
   "name": "Hashimoto Thyroiditis",
@@ -36,7 +35,9 @@
         "disease_category": "Autoimmune disease"
       },
       "status": "draft",
-      "domains": ["D01"]
+      "domains": [
+        "D01"
+      ]
     },
     {
       "id": "DME-THYROID",
@@ -45,7 +46,10 @@
       "description": "Endocrine organ targeted by autoimmune inflammation in Hashimoto thyroiditis.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D06", "D07"]
+      "domains": [
+        "D06",
+        "D07"
+      ]
     },
     {
       "id": "DME-DENDRITIC-CELL",
@@ -54,7 +58,9 @@
       "description": "Antigen-presenting immune cell capable of presenting thyroid-derived antigens to T lymphocytes.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DME-CD4-TCELL",
@@ -63,7 +69,9 @@
       "description": "Helper T lymphocyte involved in adaptive immune regulation and activation of other immune cells.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DME-CD8-TCELL",
@@ -72,7 +80,10 @@
       "description": "Cytotoxic T lymphocyte implicated in thyroid follicular cell injury.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05", "D06"]
+      "domains": [
+        "D05",
+        "D06"
+      ]
     },
     {
       "id": "DME-B-CELL",
@@ -81,7 +92,9 @@
       "description": "Adaptive immune cell involved in antigen presentation and antibody production.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DME-PLASMA-CELL",
@@ -90,7 +103,9 @@
       "description": "Differentiated antibody-secreting B-cell lineage.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DME-THYROCYTE",
@@ -99,14 +114,19 @@
       "description": "Thyroid epithelial cell responsible for thyroid hormone synthesis and storage.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05", "D06"]
+      "domains": [
+        "D05",
+        "D06"
+      ]
     },
     {
       "id": "DME-TPO",
       "entity_type": "protein",
       "name": "Thyroid peroxidase",
       "description": "Thyroid enzyme involved in thyroid hormone biosynthesis and a major thyroid autoantigen.",
-      "synonyms": ["TPO"],
+      "synonyms": [
+        "TPO"
+      ],
       "identifiers": [
         {
           "namespace": "UniProt",
@@ -114,14 +134,18 @@
         }
       ],
       "status": "draft",
-      "domains": ["D04"]
+      "domains": [
+        "D04"
+      ]
     },
     {
       "id": "DME-TG",
       "entity_type": "protein",
       "name": "Thyroglobulin",
       "description": "Thyroid-specific protein that serves as a precursor and storage matrix for thyroid hormones and as an autoantigen.",
-      "synonyms": ["Tg"],
+      "synonyms": [
+        "Tg"
+      ],
       "identifiers": [
         {
           "namespace": "UniProt",
@@ -129,27 +153,41 @@
         }
       ],
       "status": "draft",
-      "domains": ["D04"]
+      "domains": [
+        "D04"
+      ]
     },
     {
       "id": "DME-TPOAB",
       "entity_type": "protein",
       "name": "Anti-thyroid peroxidase antibody",
       "description": "Autoantibody directed against thyroid peroxidase and commonly measured in the evaluation of autoimmune thyroid disease.",
-      "synonyms": ["TPOAb", "Anti-TPO"],
+      "synonyms": [
+        "TPOAb",
+        "Anti-TPO"
+      ],
       "identifiers": [],
       "status": "draft",
-      "domains": ["D04", "D10"]
+      "domains": [
+        "D04",
+        "D10"
+      ]
     },
     {
       "id": "DME-TGAB",
       "entity_type": "protein",
       "name": "Anti-thyroglobulin antibody",
       "description": "Autoantibody directed against thyroglobulin and used as a marker of thyroid autoimmunity.",
-      "synonyms": ["TgAb", "Anti-Tg"],
+      "synonyms": [
+        "TgAb",
+        "Anti-Tg"
+      ],
       "identifiers": [],
       "status": "draft",
-      "domains": ["D04", "D10"]
+      "domains": [
+        "D04",
+        "D10"
+      ]
     },
     {
       "id": "DME-AUTOREACTIVE-TCELL",
@@ -158,7 +196,9 @@
       "description": "T-cell state in which lymphocytes recognize self-derived thyroid antigens.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DME-IMMUNE-TOLERANCE-LOSS",
@@ -167,7 +207,11 @@
       "description": "Failure of central or peripheral immune tolerance mechanisms to prevent or control self-reactive immune responses.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D02", "D05", "D08"]
+      "domains": [
+        "D02",
+        "D05",
+        "D08"
+      ]
     },
     {
       "id": "DME-ANTIGEN-PRESENTATION",
@@ -176,7 +220,10 @@
       "description": "Presentation of thyroid-derived antigenic material by antigen-presenting cells to T lymphocytes.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D04", "D05"]
+      "domains": [
+        "D04",
+        "D05"
+      ]
     },
     {
       "id": "DME-TCELL-ACTIVATION",
@@ -185,7 +232,10 @@
       "description": "Activation and expansion of T lymphocytes recognizing thyroid-associated self-antigens.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05", "D08"]
+      "domains": [
+        "D05",
+        "D08"
+      ]
     },
     {
       "id": "DME-BCELL-ACTIVATION",
@@ -194,7 +244,10 @@
       "description": "Activation of autoreactive B lymphocytes and their differentiation into antibody-secreting plasma cells.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05", "D08"]
+      "domains": [
+        "D05",
+        "D08"
+      ]
     },
     {
       "id": "DME-THYROID-INFILTRATION",
@@ -203,7 +256,10 @@
       "description": "Accumulation of lymphocytes and other immune cells within thyroid tissue.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05", "D06"]
+      "domains": [
+        "D05",
+        "D06"
+      ]
     },
     {
       "id": "DME-THYROCYTE-INJURY",
@@ -212,7 +268,83 @@
       "description": "Immune-associated injury to thyroid follicular cells through cellular and potentially antibody-associated mechanisms.",
       "identifiers": [],
       "status": "draft",
-      "domains": ["D05", "D06"]
+      "domains": [
+        "D05",
+        "D06"
+      ]
+    },
+    {
+      "id": "DME-TH1-CELL",
+      "entity_type": "cell_type",
+      "name": "T helper 1 cell",
+      "description": "CD4-positive T-cell subtype associated with cell-mediated immunity and production of IFN-gamma.",
+      "synonyms": [
+        "Th1 cell",
+        "T helper type 1 cell"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "lineage": "CD4-positive T lymphocyte"
+      },
+      "status": "draft",
+      "domains": [
+        "D05"
+      ]
+    },
+    {
+      "id": "DME-IFNG",
+      "entity_type": "protein",
+      "name": "Interferon gamma",
+      "description": "Pro-inflammatory cytokine associated with Th1 immune responses and induction of inflammatory chemokines.",
+      "synonyms": [
+        "IFN-gamma",
+        "IFN-γ"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "molecule_type": "cytokine"
+      },
+      "status": "draft",
+      "domains": [
+        "D04"
+      ]
+    },
+    {
+      "id": "DME-CXCL10",
+      "entity_type": "protein",
+      "name": "C-X-C motif chemokine ligand 10",
+      "description": "Chemokine also known as IP-10 that can attract CXCR3-expressing immune cells.",
+      "synonyms": [
+        "CXCL10",
+        "IP-10"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "molecule_type": "chemokine"
+      },
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D05"
+      ]
+    },
+    {
+      "id": "DME-CXCR3",
+      "entity_type": "protein",
+      "name": "C-X-C motif chemokine receptor 3",
+      "description": "Chemokine receptor expressed by subsets of activated T lymphocytes, including Th1 cells.",
+      "synonyms": [
+        "CXCR3"
+      ],
+      "identifiers": [],
+      "attributes": {
+        "molecule_type": "chemokine_receptor"
+      },
+      "status": "draft",
+      "domains": [
+        "D04",
+        "D05"
+      ]
     }
   ],
   "relationships": [
@@ -227,10 +359,18 @@
         "directionality": "directed",
         "directness": "unknown"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D05", "D08"]
+      "domains": [
+        "D05",
+        "D08"
+      ]
     },
     {
       "id": "DMR-HT-002",
@@ -242,10 +382,17 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-003",
@@ -258,10 +405,18 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D04", "D05"]
+      "domains": [
+        "D04",
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-004",
@@ -273,10 +428,17 @@
         "directionality": "directed",
         "directness": "unknown"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-005",
@@ -289,10 +451,17 @@
         "directionality": "directed",
         "directness": "indirect"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-002"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-002"
+      ],
       "status": "proposed",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-006",
@@ -305,10 +474,17 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-001", "DMEV-HT-002"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-001",
+        "DMEV-HT-002"
+      ],
       "status": "proposed",
-      "domains": ["D05"]
+      "domains": [
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-007",
@@ -321,10 +497,18 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D04", "D05"]
+      "domains": [
+        "D04",
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-008",
@@ -337,10 +521,18 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D04", "D05"]
+      "domains": [
+        "D04",
+        "D05"
+      ]
     },
     {
       "id": "DMR-HT-009",
@@ -353,10 +545,18 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-THYROID"],
-      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D05", "D06"]
+      "domains": [
+        "D05",
+        "D06"
+      ]
     },
     {
       "id": "DMR-HT-010",
@@ -368,10 +568,18 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-THYROID"],
-      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D05", "D06"]
+      "domains": [
+        "D05",
+        "D06"
+      ]
     },
     {
       "id": "DMR-HT-011",
@@ -383,10 +591,17 @@
         "directionality": "directed",
         "directness": "direct"
       },
-      "context_refs": ["DMC-HT-THYROID"],
-      "evidence_refs": ["DMEV-HT-002", "DMEV-HT-003"],
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002",
+        "DMEV-HT-003"
+      ],
       "status": "proposed",
-      "domains": ["D06"]
+      "domains": [
+        "D06"
+      ]
     },
     {
       "id": "DMR-HT-012",
@@ -398,10 +613,17 @@
         "directionality": "undirected",
         "directness": "unknown"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-002"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002"
+      ],
       "status": "proposed",
-      "domains": ["D01", "D10"]
+      "domains": [
+        "D01",
+        "D10"
+      ]
     },
     {
       "id": "DMR-HT-013",
@@ -413,10 +635,164 @@
         "directionality": "undirected",
         "directness": "unknown"
       },
-      "context_refs": ["DMC-HT-HUMAN"],
-      "evidence_refs": ["DMEV-HT-002"],
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-002"
+      ],
       "status": "proposed",
-      "domains": ["D01", "D10"]
+      "domains": [
+        "D01",
+        "D10"
+      ]
+    },
+    {
+      "id": "DMR-HT-014",
+      "source_id": "DME-TH1-CELL",
+      "target_id": "DME-IFNG",
+      "relationship_type": "produces",
+      "description": "Th1 cells can produce interferon gamma as part of a type 1 immune response.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-006",
+        "DMEV-HT-007"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D05"
+      ]
+    },
+    {
+      "id": "DMR-HT-015",
+      "source_id": "DME-IFNG",
+      "target_id": "DME-THYROCYTE",
+      "relationship_type": "activates",
+      "description": "Interferon gamma stimulates inflammatory responses in thyroid follicular cells, including chemokine expression.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "unknown"
+      },
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-004",
+        "DMEV-HT-005"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D05",
+        "D06"
+      ]
+    },
+    {
+      "id": "DMR-HT-016",
+      "source_id": "DME-THYROCYTE",
+      "target_id": "DME-CXCL10",
+      "relationship_type": "produces",
+      "description": "Thyroid follicular cells produce CXCL10 following inflammatory stimulation, particularly by interferon gamma.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-004",
+        "DMEV-HT-005",
+        "DMEV-HT-006"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D05",
+        "D06"
+      ]
+    },
+    {
+      "id": "DMR-HT-017",
+      "source_id": "DME-CXCL10",
+      "target_id": "DME-CXCR3",
+      "relationship_type": "binds",
+      "description": "CXCL10 binds the chemokine receptor CXCR3.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-006",
+        "DMEV-HT-007"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04"
+      ]
+    },
+    {
+      "id": "DMR-HT-018",
+      "source_id": "DME-CXCL10",
+      "target_id": "DME-TH1-CELL",
+      "relationship_type": "recruits",
+      "description": "CXCL10 can promote recruitment of CXCR3-expressing Th1 cells toward inflamed thyroid tissue.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "indirect"
+      },
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-006",
+        "DMEV-HT-007"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D05",
+        "D06",
+        "D08"
+      ]
+    },
+    {
+      "id": "DMR-HT-019",
+      "source_id": "DME-CXCR3",
+      "target_id": "DME-TH1-CELL",
+      "relationship_type": "expressed_by",
+      "description": "CXCR3 is expressed by activated Th1 lymphocytes, enabling responsiveness to CXCR3-binding chemokines.",
+      "qualifiers": {
+        "polarity": "positive",
+        "directionality": "directed",
+        "directness": "direct"
+      },
+      "context_refs": [
+        "DMC-HT-HUMAN"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-006",
+        "DMEV-HT-007"
+      ],
+      "status": "proposed",
+      "domains": [
+        "D04",
+        "D05"
+      ]
     }
   ],
   "evidence": [
@@ -543,6 +919,161 @@
       "curation": {
         "status": "unreviewed",
         "notes": "Initial source record. Review publication details and primary references before approval."
+      }
+    },
+    {
+      "id": "DMEV-HT-004",
+      "source": {
+        "source_type": "publication",
+        "title": "Detection and localization of chemokine gene expression in autoimmune thyroid disease",
+        "publication_year": 2003,
+        "journal": "Clinical Endocrinology",
+        "pmid": "12864798",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12864798/"
+      },
+      "finding": "Chemokine expression was detected in Hashimoto thyroid tissue. Thyroid follicular cells showed chemokine expression, and IFN-gamma induced chemokine gene expression in cultured thyroid cells.",
+      "interpretation": "supports",
+      "evidence_class": "human_molecular",
+      "organism": "Human",
+      "model": "Human autoimmune thyroid tissue and cultured thyroid follicular cells",
+      "method": "Immunocytochemistry and reverse-transcription polymerase chain reaction",
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-015",
+        "DMR-HT-016"
+      ],
+      "limitations": [
+        "The tissue cohort included Hashimoto thyroiditis and Graves disease.",
+        "The study does not establish that this pathway is sufficient to cause Hashimoto thyroiditis."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Primary study; independent methodological appraisal remains necessary."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Primary human tissue and cell-study evidence. Review the full paper before approval."
+      }
+    },
+    {
+      "id": "DMEV-HT-005",
+      "source": {
+        "source_type": "publication",
+        "title": "Interferon-alpha, -beta and -gamma induce CXCL9 and CXCL10 secretion by human thyrocytes: modulation by peroxisome proliferator-activated receptor-gamma agonists",
+        "publication_year": 2010,
+        "pmid": "20299237",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20299237/"
+      },
+      "finding": "In primary cultures of human thyroid follicular cells, interferon gamma induced CXCL10 secretion. TNF-alpha acted synergistically with interferons to increase chemokine secretion.",
+      "interpretation": "supports",
+      "evidence_class": "in_vitro",
+      "organism": "Human",
+      "model": "Primary cultures of human thyroid follicular cells",
+      "method": "Cell stimulation and measurement of chemokine secretion",
+      "context_refs": [
+        "DMC-HT-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-015",
+        "DMR-HT-016"
+      ],
+      "limitations": [
+        "In vitro stimulation does not establish the magnitude or necessity of this pathway in patients.",
+        "The study examined cytokine responses in cultured cells rather than disease progression in vivo."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Primary experimental study; independent methodological appraisal remains necessary."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Supports IFN-induced CXCL10 secretion by human thyrocytes."
+      }
+    },
+    {
+      "id": "DMEV-HT-006",
+      "source": {
+        "source_type": "publication",
+        "title": "Thyrocytes from autoimmune thyroid disorders produce the chemokines IP-10 and Mig and attract CXCR3+ lymphocytes",
+        "publication_year": 2001,
+        "journal": "The Journal of Clinical Endocrinology and Metabolism",
+        "doi": "10.1210/jcem.86.10.7953",
+        "pmid": "11600578",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11600578/"
+      },
+      "finding": "Thyrocytes from autoimmune thyroid disorders expressed IP-10/CXCL10 and Mig/CXCL9. CXCR3-expressing lymphoblasts migrated toward stimulated thyrocyte supernatants, and migration was reduced by blocking chemokines or CXCR3.",
+      "interpretation": "supports",
+      "evidence_class": "human_molecular",
+      "organism": "Human",
+      "model": "Autoimmune thyroid tissue, cultured thyrocytes and CXCR3-expressing lymphoblasts",
+      "method": "Chemokine expression analysis, cell culture and migration assays with blocking antibodies",
+      "context_refs": [
+        "DMC-HT-THYROID",
+        "DMC-HT-HUMAN"
+      ],
+      "relationship_refs": [
+        "DMR-HT-016",
+        "DMR-HT-017",
+        "DMR-HT-018",
+        "DMR-HT-019"
+      ],
+      "limitations": [
+        "The study examined autoimmune thyroid disorders and was not restricted to Hashimoto thyroiditis.",
+        "Cell migration assays do not reproduce the complete in vivo thyroid microenvironment."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Primary functional study; independent methodological appraisal remains necessary."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Functional evidence for CXCR3-dependent lymphocyte migration toward thyrocyte-derived chemokines."
+      }
+    },
+    {
+      "id": "DMEV-HT-007",
+      "source": {
+        "source_type": "publication",
+        "title": "Hashimoto’s thyroiditis: pathophysiology and therapy",
+        "publication_year": 2026,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779332/"
+      },
+      "finding": "Review-level synthesis describes IFN-gamma-induced CXCL10 production by thyrocytes and CXCL10/CXCR3-associated recruitment of Th1 lymphocytes, potentially sustaining local inflammatory signalling.",
+      "interpretation": "supports",
+      "evidence_class": "narrative_review",
+      "organism": "Human and experimental literature",
+      "model": "Review of clinical and experimental studies",
+      "method": "Narrative literature review",
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-THYROID"
+      ],
+      "relationship_refs": [
+        "DMR-HT-014",
+        "DMR-HT-015",
+        "DMR-HT-016",
+        "DMR-HT-017",
+        "DMR-HT-018",
+        "DMR-HT-019"
+      ],
+      "limitations": [
+        "Secondary source rather than an individual primary experiment.",
+        "Evidence strength varies across human, animal and in vitro studies.",
+        "Circulating CXCL10 is not specific to thyroid inflammation."
+      ],
+      "quality_assessment": {
+        "quality_level": "not_assessed",
+        "assessment_method": "Not independently assessed",
+        "assessment_notes": "Review-level synthesis; underlying primary studies should be curated individually."
+      },
+      "curation": {
+        "status": "unreviewed",
+        "notes": "Use as a synthesis source, not as a substitute for primary evidence."
       }
     }
   ],
@@ -719,6 +1250,38 @@
       "evidence_refs": [
         "DMEV-HT-002",
         "DMEV-HT-003"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "DME-CXCL10-CXCR3-SIGNALING",
+      "name": "IFN-gamma–CXCL10–CXCR3 inflammatory recruitment pathway",
+      "process_type": "signaling_pathway",
+      "description": "An inflammatory signalling and chemotactic recruitment pathway in which Th1-associated IFN-gamma stimulates thyrocyte chemokine production. CXCL10 can engage CXCR3 on activated Th1 cells and promote their recruitment toward inflamed thyroid tissue, potentially reinforcing local IFN-gamma signalling.",
+      "participant_refs": [
+        "DME-TH1-CELL",
+        "DME-IFNG",
+        "DME-THYROCYTE",
+        "DME-CXCL10",
+        "DME-CXCR3"
+      ],
+      "relationship_refs": [
+        "DMR-HT-014",
+        "DMR-HT-015",
+        "DMR-HT-016",
+        "DMR-HT-017",
+        "DMR-HT-018",
+        "DMR-HT-019"
+      ],
+      "context_refs": [
+        "DMC-HT-HUMAN",
+        "DMC-HT-THYROID"
+      ],
+      "evidence_refs": [
+        "DMEV-HT-004",
+        "DMEV-HT-005",
+        "DMEV-HT-006",
+        "DMEV-HT-007"
       ],
       "status": "proposed"
     }
